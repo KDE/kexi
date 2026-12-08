@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:11+0000\n"
-"PO-Revision-Date: 2026-11-22 19:50+0300\n"
+"PO-Revision-Date: 2026-12-07 17:28+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1007,7 +1007,7 @@ msgstr ""
 #: core/kexiproject.cpp:1037
 #, kde-kuit-format
 msgid "This project is opened as read only."
-msgstr "Proje saltokunur olarak açıldı."
+msgstr "Proje salt okunur olarak açıldı."
 
 #: core/kexiproject.cpp:1069
 #, kde-kuit-format
@@ -1058,13 +1058,13 @@ msgid ""
 "Could not delete this project. Database connection for this project has been "
 "opened as read only."
 msgstr ""
-"Proje silinemiyor. Bu proje için olan veri tabanı bağlantısı saltokunur "
+"Proje silinemiyor. Bu proje için olan veri tabanı bağlantısı salt okunur "
 "olarak açılmıştı."
 
 #: core/kexiproject.cpp:1524
 #, kde-kuit-format
 msgid "Open As Read Only"
-msgstr "Saltokunur Olarak Aç"
+msgstr "Salt Okunur Olarak Aç"
 
 #: core/kexiproject.cpp:1527
 #, kde-kuit-format
@@ -1074,7 +1074,7 @@ msgid ""
 "para><para>Do you want to open the file as read only?</para>"
 msgstr ""
 "<para><filename>%1</filename> adlı dosya okuma ve yazma için açılamadı.</"
-"para><para>Dosyayı saltokunur olarak açmak istiyor musunuz?</para>"
+"para><para>Dosyayı salt okunur olarak açmak istiyor musunuz?</para>"
 
 #: core/kexiprojectdata.cpp:169
 #, kde-kuit-format
@@ -1739,7 +1739,7 @@ msgstr "Kenar Boşluğu"
 #: formeditor/form_p.cpp:288 plugins/forms/kexidbfactorybase.cpp:54
 #, kde-kuit-format
 msgid "Read Only"
-msgstr "Saltokunur"
+msgstr "Salt Okunur"
 
 #: formeditor/form_p.cpp:289
 #, kde-kuit-format
@@ -3245,7 +3245,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "<project-name> (read only)"
 msgid "%1 (read only)"
-msgstr "%1 (saltokunur)"
+msgstr "%1 (salt okunur)"
 
 #: main/KexiMainWindow.cpp:2749
 #, kde-kuit-format
