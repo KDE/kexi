@@ -720,7 +720,7 @@ msgstr "全部文件"
 #, kde-format
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
-msgstr "%1|/|$[~stripAccel %1]"
+msgstr "%1"
 
 #: core/kexiguimsghandler.cpp:175 core/kexitextmsghandler.cpp:92
 #: migration/importtablewizard.cpp:428
@@ -8128,9 +8128,7 @@ msgstr "输入文件名。"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file <filename>%1</filename> does not exist."
-msgstr ""
-"无法删除工程。\n"
-"文件“%1”不存在。"
+msgstr "文件<filename>%1</filename>不存在。"
 
 #: widget/KexiFileWidgetInterface.cpp:276 widget/KexiStartupFileHandler.cpp:431
 #, kde-kuit-format
@@ -8142,9 +8140,7 @@ msgstr "输入文件名。"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file <filename>%1</filename> is not readable."
-msgstr ""
-"无法删除工程。\n"
-"文件“%1”不存在。"
+msgstr "文件<filename>%1</filename>不可读。"
 
 #: widget/KexiNameDialog.cpp:180
 #, kde-kuit-format
