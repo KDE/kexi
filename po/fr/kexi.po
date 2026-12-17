@@ -3933,7 +3933,8 @@ msgstr "Supprimer et créer"
 
 #. i18n: ectx: property (text), widget (QLabel, lbl)
 #: main/startup/KexiOpenExistingFile.ui:31
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "<b>Select existing KEXI project file to open:</b>\n"
 msgid "<b>Select existing KEXI project file to open:</b>\n"
 msgstr "<b>Sélectionnez le fichier de projet Kexi à ouvrir :</b>\n"
 
@@ -8413,7 +8414,13 @@ msgstr "Par défaut : %1"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: widget/KexiConnectionSelector.ui:50
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<title>Select Existing Database Server's Connection From the List Below</"
+#| "title>\n"
+#| "<para>You will see existing KEXI projects available for the selected "
+#| "connection. Here you may also add, edit or delete connections from the "
+#| "list.</para>\n"
 msgid ""
 "<title>Select Existing Database Server's Connection From the List Below</"
 "title>\n"
@@ -8939,7 +8946,10 @@ msgstr "Projets stockés sur un serveur de bases de données"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: widget/KexiProjectSelector.ui:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<b>There are KEXI projects you have recently opened.</b> Select one you "
+#| "wish to open:\n"
 msgid ""
 "<b>There are KEXI projects you have recently opened.</b> Select one you wish "
 "to open:\n"
