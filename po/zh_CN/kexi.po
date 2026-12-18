@@ -2446,12 +2446,10 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, m_replaceLbl)
 #: main/kexifinddialog.ui:110
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Replace"
+#, kde-format
 msgctxt "Replace all occurrences with"
 msgid "Re&place with:"
-msgstr "替换"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_promptOnReplace)
 #: main/kexifinddialog.ui:129
@@ -2481,20 +2479,17 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_match)
 #: main/kexifinddialog.ui:187
-#, fuzzy, kde-format
-#| msgctxt "Table field"
-#| msgid "Field"
+#, kde-format
 msgctxt "Match: Whole Field"
 msgid "Whole Field"
-msgstr "autoField"
+msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_match)
 #: main/kexifinddialog.ui:192
-#, fuzzy, kde-format
-#| msgid "Start at line:"
+#, kde-format
 msgctxt "Match: Start of Field"
 msgid "Start of Field"
-msgstr "起始行："
+msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_search)
 #: main/kexifinddialog.ui:204
@@ -2505,11 +2500,10 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_search)
 #: main/kexifinddialog.ui:209
-#, fuzzy, kde-format
-#| msgid "Move Down"
+#, kde-format
 msgctxt "Search Down"
 msgid "Down"
-msgstr "下移"
+msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_search)
 #: main/kexifinddialog.ui:214
@@ -2526,11 +2520,10 @@ msgstr "替换(&R)"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_btnReplaceAll)
 #: main/kexifinddialog.ui:277
-#, fuzzy, kde-format
-#| msgid "Replace All"
+#, kde-format
 msgctxt "Replace All Occurrences"
 msgid "Replace All"
-msgstr "全部替换"
+msgstr ""
 
 #: main/KexiGlobalViewModeSelector.cpp:131
 #, kde-kuit-format
@@ -3752,10 +3745,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btn_advanced)
 #: main/startup/KexiOpenExistingFile.ui:89
-#, fuzzy, kde-format
-#| msgid "Advanced Options"
+#, kde-format
 msgid "&Advanced "
-msgstr "高级选项"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: main/startup/KexiOpenExistingFile.ui:104
@@ -3823,35 +3815,29 @@ msgstr "数据库密码"
 
 #. i18n: ectx: property (text), widget (KexiCommandLinkButton, btn_file)
 #: main/startup/KexiProjectStorageTypeSelectionPage.ui:31
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgctxt "New Project Stored in File"
 msgid "File"
-msgstr "文件"
+msgstr ""
 
 #. i18n: ectx: property (description), widget (KexiCommandLinkButton, btn_file)
 #: main/startup/KexiProjectStorageTypeSelectionPage.ui:37
-#, fuzzy, kde-format
-#| msgctxt "@title:tab"
-#| msgid "Projects Stored in File"
+#, kde-format
 msgid "New Project Stored in File"
-msgstr "存储于文件的项目"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (KexiCommandLinkButton, btn_server)
 #: main/startup/KexiProjectStorageTypeSelectionPage.ui:47
-#, fuzzy, kde-format
-#| msgid "From Server..."
+#, kde-format
 msgctxt "New Project Stored on Database Server"
 msgid "Server"
-msgstr "从服务器..."
+msgstr ""
 
 #. i18n: ectx: property (description), widget (KexiCommandLinkButton, btn_server)
 #: main/startup/KexiProjectStorageTypeSelectionPage.ui:53
-#, fuzzy, kde-format
-#| msgctxt "@title:tab"
-#| msgid "Projects Stored on Database Server"
+#, kde-format
 msgid "New Project Stored on Database Server"
-msgstr "存储于数据库服务器的项目"
+msgstr ""
 
 #: main/startup/KexiRecentProjectsModel.cpp:70
 #, kde-kuit-format
@@ -3923,18 +3909,15 @@ msgstr "最后打开 %1"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: main/startup/KexiServerDBNamePage.ui:31
-#, fuzzy, kde-format
-#| msgid "Project caption"
+#, kde-format
 msgid "Project caption:"
-msgstr "工程标题"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
 #: main/startup/KexiServerDBNamePage.ui:60
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Project Caption & Database Name"
+#, kde-format
 msgid "Project's database name:"
-msgstr "工程标题和数据库名称"
+msgstr ""
 
 #: main/startup/KexiStartup.cpp:248
 #, kde-format
@@ -8073,12 +8056,7 @@ msgstr "默认：%1"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: widget/KexiConnectionSelector.ui:50
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "<para>Select database server's connection you wish to use to create a new "
-#| "KEXI project.</para><para>Here you may also add, edit or delete "
-#| "connections from the list.</para>"
+#, kde-format
 msgid ""
 "<title>Select Existing Database Server's Connection From the List Below</"
 "title>\n"
@@ -8086,8 +8064,6 @@ msgid ""
 "connection. Here you may also add, edit or delete connections from the list."
 "</para>\n"
 msgstr ""
-"<para>选择您想要用来创建新 KEXI 项目的数据库服务器连接。</para><para>您也可以"
-"在此添加、编辑或删除列表中的连接。</para>"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: widget/KexiConnectionSelector.ui:104
@@ -8097,18 +8073,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btn_add)
 #: widget/KexiConnectionSelector.ui:155
-#, fuzzy, kde-format
-#| msgctxt "@action:button Add Database Connection"
-#| msgid "&Add"
+#, kde-format
 msgid "&Add..."
-msgstr "添加(&A)"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btn_edit)
 #: widget/KexiConnectionSelector.ui:168
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "&Edit..."
-msgstr "编辑(&E)"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btn_remove)
 #: widget/KexiConnectionSelector.ui:181
@@ -8192,18 +8165,15 @@ msgstr "定义查询..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: widget/KexiDBCaptionPage.ui:31
-#, fuzzy, kde-format
-#| msgid "Project caption"
+#, kde-format
 msgid "Pro&ject caption: "
-msgstr "工程标题"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_requester)
 #: widget/KexiDBCaptionPage.ui:63
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Project Caption & Filename"
+#, kde-format
 msgid "Project file&name:"
-msgstr "项目标题和文件名"
+msgstr ""
 
 #: widget/kexidbconnectionwidget.cpp:90
 #, kde-kuit-format
@@ -8304,26 +8274,21 @@ msgstr "打开数据库连接"
 
 #. i18n: ectx: property (title), widget (QGroupBox, authenticationGBox)
 #: widget/kexidbconnectionwidget.ui:90
-#, fuzzy, kde-format
-#| msgid "Orientation"
+#, kde-format
 msgid "Authentication"
-msgstr "方向"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, userLbl)
 #: widget/kexidbconnectionwidget.ui:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button Rename object"
-#| msgid "Rename"
+#, kde-format
 msgid "&Username:"
-msgstr "重命名"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, passwordLbl)
 #: widget/kexidbconnectionwidget.ui:116
-#, fuzzy, kde-format
-#| msgctxt "Property: Password Mode for line edit"
-#| msgid "Password Mode"
+#, kde-format
 msgid "&Password:"
-msgstr "密码模式"
+msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkSavePassword)
 #: widget/kexidbconnectionwidget.ui:137
@@ -8339,18 +8304,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSavePassword)
 #: widget/kexidbconnectionwidget.ui:140
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Database Password"
+#, kde-format
 msgid "Save password"
-msgstr "数据库密码"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
 #: widget/kexidbconnectionwidget.ui:174
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgid "&Name:"
-msgstr "名称："
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, titleLabel)
 #: widget/kexidbconnectionwidget.ui:193
@@ -8360,10 +8322,9 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, locationBGrp)
 #: widget/kexidbconnectionwidget.ui:289
-#, fuzzy, kde-format
-#| msgid "Database server:"
+#, kde-format
 msgid "Database Server"
-msgstr "数据库服务器："
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, lblEngine)
 #: widget/kexidbconnectionwidget.ui:298
@@ -8373,17 +8334,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, localhostRBtn)
 #: widget/kexidbconnectionwidget.ui:335
-#, fuzzy, kde-format
-#| msgid "on local server"
+#, kde-format
 msgid "Local server"
-msgstr "在本地服务器"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, remotehostRBtn)
 #: widget/kexidbconnectionwidget.ui:348
-#, fuzzy, kde-format
-#| msgid "Database server:"
+#, kde-format
 msgid "Remote server"
-msgstr "数据库服务器："
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, hostLbl)
 #: widget/kexidbconnectionwidget.ui:357
@@ -8393,19 +8352,16 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, portLbl)
 #: widget/kexidbconnectionwidget.ui:383
-#, fuzzy, kde-format
-#| msgid "Export:"
+#, kde-format
 msgid "Port:"
-msgstr "导出："
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkPortDefault)
 #: widget/kexidbconnectionwidget.ui:424
-#, fuzzy, kde-format
-#| msgctxt "Value of \"Tristate\" property in checkbox: default"
-#| msgid "Default"
+#, kde-format
 msgctxt "port: default"
 msgid "Default"
-msgstr "默认"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUseSocket)
 #: widget/kexidbconnectionwidgetdetails.ui:34
@@ -8415,20 +8371,16 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSocketDefault)
 #: widget/kexidbconnectionwidgetdetails.ui:80
-#, fuzzy, kde-format
-#| msgctxt "Value of \"Tristate\" property in checkbox: default"
-#| msgid "Default"
+#, kde-format
 msgctxt "socket: default"
 msgid "Default"
-msgstr "默认"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
 #: widget/kexidbconnectionwidgetdetails.ui:140
-#, fuzzy, kde-format
-#| msgctxt "Plugin description"
-#| msgid "Description:"
+#, kde-format
 msgid "&Description:"
-msgstr "描述："
+msgstr ""
 
 #: widget/KexiDBPasswordDialog.cpp:58
 #, kde-kuit-format
@@ -8562,19 +8514,15 @@ msgstr "%1 <resource>%2</resource>"
 
 #. i18n: ectx: property (text), widget (QLabel, prompt)
 #: widget/KexiPasswordWidget.ui:49
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Supply a password below."
+#, kde-format
 msgid "Supply a password below."
-msgstr "在下面提供密码。"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, userNameLabel)
 #: widget/KexiPasswordWidget.ui:87
-#, fuzzy, kde-format
-#| msgctxt "@action:button Rename object"
-#| msgid "Rename"
+#, kde-format
 msgid "Username:"
-msgstr "重命名"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, anonymousLabel)
 #: widget/KexiPasswordWidget.ui:104
@@ -8584,18 +8532,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
 #: widget/KexiPasswordWidget.ui:121
-#, fuzzy, kde-format
-#| msgid "Database server:"
+#, kde-format
 msgid "Database name:"
-msgstr "数据库服务器："
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, passwordLabel)
 #: widget/KexiPasswordWidget.ui:155
-#, fuzzy, kde-format
-#| msgctxt "Property: Password Mode for line edit"
-#| msgid "Password Mode"
+#, kde-format
 msgid "Password:"
-msgstr "密码模式"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, keepCheckBoxLabel)
 #: widget/KexiPasswordWidget.ui:185
@@ -8605,19 +8550,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, option_file)
 #: widget/kexiprjtypeselector.ui:51
-#, fuzzy, kde-format
-#| msgctxt "@title:tab"
-#| msgid "Projects Stored in File"
+#, kde-format
 msgid "Projects stored in a file"
-msgstr "存储于文件的项目"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, option_server)
 #: widget/kexiprjtypeselector.ui:86
-#, fuzzy, kde-format
-#| msgctxt "@title:tab"
-#| msgid "Projects Stored on Database Server"
+#, kde-format
 msgid "Projects stored on a database server"
-msgstr "存储于数据库服务器的项目"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: widget/KexiProjectSelector.ui:33
@@ -8629,18 +8570,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: widget/KexiProjectSelector.ui:74
-#, fuzzy, kde-format
-#| msgctxt "Project global view mode (noun)"
-#| msgid "Project"
+#, kde-format
 msgid "Project Name"
-msgstr "项目"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: widget/KexiProjectSelector.ui:107
-#, fuzzy, kde-format
-#| msgid "&New Connection"
+#, kde-format
 msgid "Connection"
-msgstr "新建连接(&N)"
+msgstr ""
 
 #: widget/KexiProjectSelectorWidget.cpp:94
 #, kde-kuit-format
